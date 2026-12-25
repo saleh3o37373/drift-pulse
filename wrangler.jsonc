@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "drift-pulse",
+  "main": "src/index.tsx",
+  "compatibility_date": "2025-04-01",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "drift-pulse-db",
+      "database_id": "e30ceabb-02ae-4765-9b41-30168968d4e7",
+      "migrations_dir": "migrations"
+    }
+  ]
+}
